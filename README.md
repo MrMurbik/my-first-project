@@ -21,10 +21,9 @@
 
 ## 📂 Проекты
 
-- [01_Guess_Number](01_Guess_Number) — игра «Угадай число».
-- [02_Guess_Number_v2](02_Guess_Number_v2) — улучшенная версия с `try/except`.
-- [03_Password_Generator](03_Password_Generator) — генератор паролей на `secrets`.
-- [04_Parser_Vacancies](04_Parser_Vacancies) — мини-парсер вакансий.
+- [01_Guess_Number](01_Guess_Number) — игра «Угадай число» (два файла: `guess_number.py` и `guess_number_v2.py`).
+- [02_Password_Generator](02_Password_Generator) — генератор паролей на `secrets`.
+- [03_Parser_Vacancies](03_Parser_Vacancies) — мини-парсер вакансий.
 
 ## 📚 Практика
 
